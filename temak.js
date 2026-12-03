@@ -259,7 +259,7 @@ var temak =
         {cim:"mérőhely szabványosítás", subfolder:"/villany", nev:"szabvany", ver:0, kelt:"2026-05-16"},
         {cim:"villanyautó", subfolder:"/villany", nev:"villanyauto", ver:"2026-11-08", kelt:"2026-08-20"},
         {cim:"AC-töltő", subfolder:"/villany", nev:"tolto", ver:0, kelt:"2026-09-08"},
-        {cim:"elektromos energiatároló", subfolder:"/villany", nev:"tarolo", ver:0, kelt:"2026-09-11"}
+        {cim:"elektromos energiatároló", subfolder:"/villany", nev:"tarolo", ver:"2026-12-03", kelt:"2026-09-11"}
       ],
       "i": [{cim:"ülni babérokon, kényelmesen", nev:"baber", ver:0, kelt:"2022-11-02"}],
       "j": [{cim:"jelzések haszna", nev:"jelzesek",ver:"2026-08-30", kelt:"2023-03-21"}],
