@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <title>borospince</title>
+  <meta name="description" content="Nem tévedek nagyot azt állítva, hogy az amerikai kontinens országaiban európai nyelveket beszélnek. Hogyan védhették volna meg ősi kultúráikat az ottaniak a konkvisztádoroktól, kolonizálóktól? A block all szabály alkalmazásával.">
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/borok/styles_cs2020.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined">
+  <link rel="icon" href="/src_home/favicon.ico" type="image/x-icon">
+  <link rel="canonical" href="https://pince.eu/it/block-all">
+</head>
+<body>
+  <div class="active-footer">
+    <a onclick="window.scrollTo(0,0);"><span class="back-to-top"><span class="material-icons-outlined">&#xe5ce;</span></span></a>
+  </div>
+  <section id="container_cs2020">
+    <div class="nav-wrapper">
+      <div id="hamburger" class="nav-link-wrapper material-icons-outlined">&#xe5d2;</div>
+      <div class="left-side">
+        <div id="bigyo">
+          <div id="balmenu">
+            <div class="nav-link-wrapper">
+              <a href="/index"><span class="material-icons-outlined">&#xe88a;</span></a>
+            </div>
+            <button id="kjelzo"></button><br>
+            <button id="holtart"></button><br>
+            <button class="tlan" id="naptar"></button>
+          </div>
+        </div>
+        <select name="it"></select>
+      </div>
+    </div>
+    <div class="content">
+      <h1>Magas kerítés, kulcsra zárt ajtó és <i>block all</i></h1>
+      <div class="box">
+        <div class="box-text">
+          <p>
+            Pengedrót, rács, lakat, vizesárok és felvonóhíd. Infrasorompó, biztonsági kamera és a számítógéphálózatokban alkalmazott tűzfal. Van emlékem erről a felsorolásról, mert a rémtörténetek egyik korábbi írásában már <a href="/olv/rem/tellvilmos#akadaly">szerepelt</a>. Mégsem zavaró ismétlés, mert a friss hírek most megint időszerűvé tették.
+          </p>
+        </div>
+      </div>
+      <div class="box">
+        <div class="box-text">
+          <p>
+            Egy ideje várom a december 8-át, mert ezen a napon jelent volna meg a FreeBSD 15.2 végleges változata, de valami közbejött, és az új ütemezés szerint egy hetet <a href="https://www.freebsd.org/releases/15.2R/schedule/">csúszik a megjelenés</a>. Látok összefüggést a napokban felbukkant aggasztó hírek és e késés között.
+            Miféle hírek? Például: az egész digitális világ biztonságát veszélyezteti az AI, ezért az internetet védő titkosítás is <a href="https://openai.com/index/joint-statement-recent-advances-cryptography/">sebezhető</a>. A lényeget felfogják a laikusok is, miszerint szarban vagyunk (leszünk hamarosan),
+            mégsem néznék a motorháztető alá, mert nem sokat értenék a részletekből. Kit aggasztanak ezek a hírek? Azt, aki letolt gatyával sem szívesen állna a főtéren, fényes nappal, népes közönség előtt. Szerintem nem zárható ki, hogy a FreeBSD alkotói is félnek valamitől, és még dolgoznak egy keveset a kiadáson, nehogy később megijedjenek.
+            Ha profi lennék, és nem veszett volna ki belőlem a fiatalkori heves érdeklődés minden tudnivaló iránt, akkor nem tippelnék, hanem a <a href="https://cgit.freebsd.org/src/commit/?h=releng/15.2&id=12bd439465c41b867a559ad868cce0d6761924fa">commitnaplóban</a> nézegetném a részleteket. Manapság azonban már nem vagyok ennyire lelkes, ráadásul a tájékozatlanságomból az égvilágon semmiféle hátrány nem származik.
+          </p>
+        </div>
+        <div class="box-text">
+          <p>
+            Eddig nem gondoltam vele, de most felcsigázták a kíváncsiságomat, és ránéztem a 15.1-es kiadás részleteire. Egyrészt megnyugtató, másrészt elégedettséggel tölt el a kapott tájékoztatás:
+            <br>
+            <i>FreeBSD 15-ös ága már eleve modern OpenSSL 3.x és OpenSSH verziókra épül. Az OpenSSH már egy ideje alapértelmezetten használ hibrid PQC kulcscserét (sntrup761x25519-sha512), az OpenSSL pedig a 3.5-ös verziótól (amely már elérhető a portokból, és az alaprendszerbe is integrálódik a főverziókkal) natívan támogatja a NIST PQC szabványokat (ML-KEM, ML-DSA).</i>
+            <br>
+            Egy közértben nem sokat adnék a boltos szavára, hogy friss velőt árul (ilyesmit csak hentesnél szabad vásárolni). A FreeBSD-t fejlesztő csapat azonban fegyelmezettségéről híres: ha ők állítanak valamit, azt hajlamos vagyok elhinni. Azt is elhiszem, hogy akik még mindig Windows 10-et használnak, azok megszívják:
+            könnyen lehet, hogy a nem frissített rendszerükön OpenSSH 8.1 verzió működik, ami még <i> nem támogatja a posztkvantum hibrid kulcscserét, így a kapcsolat nem védett a kvantum- vagy jövőbeli visszafejtési támadások ellen.</i>
+          </p>
+        </div>
+        <div class="box-text-update">
+          <p>
+            Az eljárás ahhoz hasonlít, ahogyan a sci-fi történetben hibernálják a gyógyíthatatlan beteget, hogy száz év múlva felébresszék, és az addigra kifejlesztett gyógymódot alkalmazhassák rajta. A kriptográfia vészes fejlődése szerintem jóval hamarabb végbemegy.
+          </p>
+        </div>
+      </div>
+      <div class="box">
+        <div class="box-text">
+          <p>
+            Ma reggel az LG gyárainak leállásáról olvasok az újságban, aminek okaként kibertámadást jelöltek meg. Néhány hete ismét áruházak mélyhűtőit melegítették fel hackerek, egy hónapja pedig a valaha véghezvitt legnagyobb lopásról számoltak be a hírekben – a kriptotőzsde elleni támadásért szintén hackerek felelősek.
+            <br>
+            Visszatérő téma ez, amire néhány éve külön fejezetet szenteltem a <i>Nem hackernek való vidék</i> című írásban. Emlékszem, ahogy a hackerek elleni védekezést a szűzlányokat az udvarlóktól megvédeni kész apák küzdelméhez <a href="/it/hacker#2023-06-04T08:00">hasonlítottam</a>.
+            Akkor is hangot adtam véleményemnek, és most is úgy látom, hogy ha egy hacker nemcsak ugatja a témát, hanem körültekintően, jó szakember módjára jár el, akkor nincs félnivalója. Ha betart bizonyos szabályokat, akkor nem kell lebukástól tartania, és ez a biztonságérzet, a büntetlenség ígérete kihozza az emberből a gátlástalan bűnözőt.
+            Hiába vezetsz <a href="/olv/velemeny/egzakt#uborka">áramot a kerítésbe</a> vagy teszel ki mérget, esetleg engeded ki a kutyát éjszakára, ezek a módszerek egy hackerre nem hatnak.
+          </p>
+        </div>
+        <div class="box-text">
+          <p>
+            Nem tévedek nagyot azt állítva, hogy az amerikai kontinens országaiban európai nyelveket beszélnek. Hogyan védhették volna meg ősi kultúráikat az ottaniak a konkvisztádoroktól, kolonizálóktól? A <i>block all</i> szabály alkalmazásával. Elgondolkodtató, hogy a néhány hajónyi legénységgel induló folyamat milyen nagy hatást gyakorolt a leuralt társadalmakra,
+            mint ahogy Indiát is leigázta egy maroknyi angol. Mi vezetett ehhez a gyökeres változáshoz? Az őslakosok jóhiszemű, mulya viselkedése, a <i>block all</i> szabály elvetése (⚠️ez történelmileg persze nem egészen helytálló, de gondolatkísérletnek érdekes).
+          </p>
+        </div>
+        <div class="box-text">
+          <p>
+            A címbeli <i>magas kerítés, kulcsra zárt ajtó</i> alapján megalapozottan számíthattál paranoiás, az elszigetelődés mellett érvelő gondolatokra, de ha nem esel a szabályok egysíkú alkalmazásának hibájába, akkor a rendszerben megjelenhetnek az <i>allow</i> és <i>whitelist</i> elemek is.
+            Az alapvető tiltást ezekkel fűszerezve enyhíthető a szigor. Kicsiben gondolkodva nem őseim kultúrájának fennmaradása érdekében alkalmazok szigorú szabályokat, és nem is a kereskedelmet, továbbá a népek barátságát kívánom erősíteni az engedményekkel. Rablókat, sunyi tolvajokat, rosszakarókat, parazitákat kell kirekesztenem a háztartásból.
+          </p>
+        </div>
+        <div class="box-text-update">
+          <p>
+            A <i>block all</i> magyarázatára egyszer egy viccesnek hitt példával éltem, amin keresztül a lényeg könnyen érthetővé válik: kiakasztok egy táblát az intézmény bejáratára, hogy <i>mindenki menjen a picsába</i>. Miután ülepedett az ötlet, már nem találtam megfelelő példának, mert ez a durva elutasítás nem hagy kétséget: aki ezt a felhívást meglátja, sarkon fordul, és elkullog.
+            A sokat emlegetett tűzfalszabály inkább úgy szemléltethető a bejáratánál, hogy hiányzik a csengő, a postaláda, a házszám és a kilincs. Ez a helyzet mutatkozik nálam is. Ha nincs kilincs, akkor meg sem próbálnak benyitni, és a nem létező postaládát sem tömik meg kéretlen reklámújságokkal. Házszám híján pedig azt sem tudják, hogy jó helyen járnak-e.
+            <br>
+            Lazítható a merev elutasítás: ha ismerőst azonosítok a kapu előtt, akkor beengedem. Ha tudja a telefonszámomat, és bejelentkezik, akkor is beengedem, és természetesen az is bejöhet, aki velem van. Tehát alaposan átgondolva a lehetséges hatást, a <i>block all</i> nem egyenértékű a <i>mindenki menjen a picsába</i> táblával.
+            <br>
+            Tudtad, hogy a csengő nemcsak feléd jelez, hanem annak kiderítésére is alkalmas, hogy otthon vagy-e. Ha csengetésre ajtót nyitsz, akkor vizet kérnek vagy a szomszéd felől érdeklődnek ártatlanul, te meg átlátsz a szitán, és elhajtod a zsiványokat a francba. Viszont ha senki nem jelentkezik a csengetésre, akkor a bűnözők felbátorodnak, felnyomják a kéglit, és visznek minden mozdíthatót. Ezért ne szerelj csengőt a bejárathoz, pusztán a komfort fokozása érdekében. Társasházban nincs jelentősége, mert ott akár kopoghatnak vagy dörömbölhetnek is az ajtón.
+            <br><br>
+            A tűzfalszabályokkal védett bejárat meghatározott viselkedésre kényszeríti a látogatókat. Emberi viszonylatban azonban a bejutás engedélyezésén túl a fogadtatásban is lehetnek különbségek: vörös szőnyeget terítenek eléd, és katonazenekarral keltenek zajt a tiszteletedre.
+            Nálam hiányoznak ezek a külsőségek, de ha valakinek különösen kedvezni akarok, akkor annak nem kell bebocsátásért folyamodnia, mert nyitott kapuval várom. Sőt, akinek igazán kedvében akarok járni, annak kitárom mindkét kapuszárnyat.
+          </p>
+        </div>
+      </div>
+    </div>
+    <div class="footer"></div>
+  </section>    
+</body>
+</html>
+<script src="/temak.js"></script>
+<script src="/fejezetek.js"></script>

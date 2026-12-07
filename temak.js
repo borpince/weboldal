@@ -269,7 +269,8 @@ var temak =
       "n": [{cim:"a negatív reklám hatása", nev:"negativ-reklam", ver:0, kelt:"2024-05-14"}],
       "o": [{cim:"elterelt figyelem", nev:"elterelve", ver:0, kelt:"2025-04-03"}],
       "p": [{cim:"egyről kettőre", nev:"egykettore", ver:"2026-02-14", kelt:"2025-08-11"}],
-      "q": [{cim:"wi-fi roaming", nev:"roaming", ver:0, kelt:"2026-02-21"}]
+      "q": [{cim:"wi-fi roaming", nev:"roaming", ver:0, kelt:"2026-02-21"}],
+      "r": [{cim:"block all", nev:"block-all", ver:0, kelt:"2026-12-08"}]
     }
   },
 }
