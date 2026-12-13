@@ -123,12 +123,12 @@
             <br>
             Nála messze nem ideálisak a körülmények napelemek elhelyezéséhez. Sem a tető tájolása, sem dőlésszöge nem irigylésre méltó. A Földközi‑tenger vidékén elterjedt kolostorfedéshez hasonló tulajdonságokkal bíró fedél egyik fele északkeletre, a másik délnyugatra lejt – egyik sem vonzó lehetőség (a szerelemben talán szerencsésebb a manus).
           </p>
-          <figure>
-            <div class="box-img">
-              <img src="https://kep.pince.eu/napelem-1ff.webp">
-            </div>
-            <figcaption>forrás: <a href="https://earth.google.com/">Google Earth</a></figcaption>
-          </figure>
+          <div class="slideshow-instance" id="dia4">
+            <br>
+            <div class="slides-inner"></div>
+            <a class="prev">&#10094;</a>
+            <a class="next">&#10095;</a>
+          </div>
           <p>
             A délnyugati síkra esett a választás, mert a másik oldalt egy magas fa árnyékolja. Szerelhetett volna a tetőre olyan állványokat, amik a napelemeket optimális irányba fordítják, de a végső döntés szerint a tetősíkkal párhuzamosan rögzített 46 darab 300 wattos panelt.
             Ez jóval több annál, mint amennyi ideális tájolás mellett ugyanennyi energiát termelne. Az állványok alkalmazása megdrágítaná és bonyolultabbá tenné a szerkezetet, amihez képest a többlet panelmennyiség csak megdrágította, de legalább nem bonyolította — ez is egy megoldása a problémának, amikor a költözés nem opció.
@@ -172,7 +172,7 @@
         </div>
         <div class="box-text">
           <p>
-            Minden működik, de a csatlakozási feltételek közül a mérőhely nem felel meg a jelenlegi szabványoknak. Hosszútávon nem tartható helyzet, hogy az éppen intézkedő szakemberek jóindulatától függjön az eljárás sikere, ezért nem maradhat el egy új villanyóraszekrény kialakítása.
+            Minden működik, de a csatlakozási feltételek közül a mérőhely nem felel meg a jelenlegi szabványoknak. Hosszútávon nem tartható helyzet, hogy az éppen intézkedő szakemberek jóindulatától függjön az eljárás sikere, ezért nem maradhat el egy <a href="/it/villany/szabvany">új villanyóraszekrény</a> kialakítása.
           </p>
         </div>
       </div>
@@ -191,11 +191,13 @@
 const diaData1 = [{src: "napelem-1a"},{src: "napelem-1b"},{src: "napelem-1c"},{src: "napelem-1d"}];
 const diaData2 = [{src: "napelem-1i"},{src: "napelem-1j"},{src: "napelem-1k"},{src: "napelem-1l"},{src: "napelem-1m"},{src: "napelem-1n"},{src: "napelem-1o"}];
 const diaData3 = [{src: "napelem-1p"},{src: "napelem-1q"}];
+const diaData4 = [{src: "napelem-1ff"},{src: "napelem-1ff2"}];
 
 window.addEventListener('load', () => {
   new Slideshow('#dia1', diaData1);
   new Slideshow('#dia2', diaData2);
   new Slideshow('#dia3', diaData3);
+  new Slideshow('#dia4', diaData4, {speed: 2000,text:'forrás: <a href="https://earth.google.com/">Google Earth</a>'});
 });
 
 </script>
