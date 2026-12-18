@@ -363,7 +363,7 @@
             if ((le.nev.indexOf("//") == -1) && (le.hasOwnProperty("kelt"))) { //nem külső link, közzétéve
               var eleres = `${temak[tk].folder}${subfolder}/${le.nev}`;
               txt += `${cim}${eleres}\n`; //.html nélkül!
-              xml += `<url><loc>${cim}${eleres}</loc><lastmod>${le.ver == 0 ? le.kelt:le.ver}</lastmod></url>\n`;
+              xml += `<url><loc>${cim}${eleres}</loc><lastmod>${le.ver == 0 ? le.kelt:le.ver.slice(0,10)}</lastmod></url>\n`;
               redir_txt += `${eleres}.html ${eleres} 301\n`; link_txt += `<link rel="canonical" href="https://pince.eu${eleres}">\n`;
             }
           }
