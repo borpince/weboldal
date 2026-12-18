@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://pince.eu/index</loc><lastmod>2026-12-07</lastmod></url>
+<url><loc>https://pince.eu/index</loc><lastmod>2026-12-18</lastmod></url>
 <url><loc>https://pince.eu/borok/01</loc><lastmod>2024-04-25</lastmod></url>
 <url><loc>https://pince.eu/borok/02</loc><lastmod>2024-04-21</lastmod></url>
 <url><loc>https://pince.eu/borok/03</loc><lastmod>2023-09-25</lastmod></url>
@@ -98,6 +98,7 @@
 <url><loc>https://pince.eu/olv/velemeny/rokonlelkek</loc><lastmod>2026-01-16</lastmod></url>
 <url><loc>https://pince.eu/olv/velemeny/kurtag</loc><lastmod>2026-02-27</lastmod></url>
 <url><loc>https://pince.eu/olv/velemeny/impulzus</loc><lastmod>2026-03-15</lastmod></url>
+<url><loc>https://pince.eu/olv/velemeny/koklerek</loc><lastmod>2026-12-19</lastmod></url>
 <url><loc>https://pince.eu/olv/bv/borverseny</loc><lastmod>2023-04-18</lastmod></url>
 <url><loc>https://pince.eu/olv/bv/bm2022</loc><lastmod>2022-10-17</lastmod></url>
 <url><loc>https://pince.eu/olv/bv/podumon2023</loc><lastmod>2023-04-17</lastmod></url>
@@ -191,5 +192,5 @@
 <url><loc>https://pince.eu/it/elterelve</loc><lastmod>2025-04-03</lastmod></url>
 <url><loc>https://pince.eu/it/egykettore</loc><lastmod>2026-02-14</lastmod></url>
 <url><loc>https://pince.eu/it/roaming</loc><lastmod>2026-02-21</lastmod></url>
-<url><loc>https://pince.eu/it/block-all</loc><lastmod>2026-12-06</lastmod></url>
+<url><loc>https://pince.eu/it/block-all</loc><lastmod>2026-12-08</lastmod></url>
 </urlset>
